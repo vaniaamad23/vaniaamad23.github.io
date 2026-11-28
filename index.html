@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vania Amad</title>
+<meta name="description" content="Vania Amad, computer science student at LUMS working on applied machine learning, Android security and data for economic policy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141414);--ink:light-dark(#1a1a1a,#e6e6e6);--mute:light-dark(#666,#9a9a9a);--rule:light-dark(#e5e5e5,#2c2c2c);--link:light-dark(#1f4e8c,#8db4e8)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,"Times New Roman",serif;overflow-x:clip}
+main{max-width:700px;margin:0 auto;padding:64px 20px 80px}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+header{display:flex;gap:28px;align-items:center}
+header .text{flex:1}
+header img{width:132px;height:152px;object-fit:cover;border-radius:4px;flex:none}
+h1{font-size:34px;font-weight:600;line-height:1.15;margin:0 0 6px;letter-spacing:-.01em}
+.sub{color:var(--mute);margin:0 0 4px}
+.links{margin:10px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:4px 20px}
+h2{font-size:20px;font-weight:600;margin:48px 0 14px}
+p{margin:0 0 14px}
+.item{margin:0 0 20px}
+.item p{margin:2px 0 0}
+.head{display:flex;justify-content:space-between;gap:16px;align-items:baseline}
+.head b{font-weight:600}
+.when{color:var(--mute);white-space:nowrap;font-size:16px}
+.meta{color:var(--mute);font-style:italic}
+ul.plain{margin:0;padding:0;list-style:none}
+ul.plain li{margin:0 0 8px}
+footer{margin-top:56px;color:var(--mute);font-size:15px}
+@media(max-width:560px){header{flex-direction:column-reverse;align-items:flex-start;gap:18px}header img{width:110px;height:127px}main{padding-top:40px}h1{font-size:30px}.head{flex-direction:column;gap:0}body{font-size:16.5px}}
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <div class="text">
+    <h1>Vania Amad</h1>
+    <p class="sub">Computer science, Lahore University of Management Sciences (LUMS)</p>
+    <ul class="links">
+      <li><a href="mailto:vaniammad@gmail.com">Email</a></li>
+      <li><a href="cv.pdf">CV</a></li>
+      <li><a href="https://www.linkedin.com/in/vania-amad-b52914346/">LinkedIn</a></li>
+      <li><a href="https://github.com/vaniaamad23">GitHub</a></li>
+    </ul>
+  </div>
+  <img src="photo.jpg" alt="Vania Amad" width="132" height="152">
+</header>
+
+<h2>About</h2>
+<p>I am a final-year computer science student at LUMS, with a minor in economics and mathematics, graduating in May 2027. I am also Head Teaching Assistant for Data Science.</p>
+<p>I am interested in technology people can rely on when it was not built with them in mind: someone fooled by a fake banking app, a small business whose scanned statements a model misreads, a user who writes in Urdu. I study Android app impersonation with Professor Abdullah Imran at Purdue, have built AI tools at <a href="#nayapay">NayaPay</a> and <a href="#scb">Standard Chartered</a>, and my analysis at <a href="#pakwheels">PakWheels</a> informed Pakistan's 2026 decision to lift its limit on importing older cars.</p>
+
+<h2>Research</h2>
+
+<div class="item">
+  <div class="head"><b>How Android apps impersonate other apps</b><span class="when">2026 to now</span></div>
+  <p class="meta">With Professor Abdullah Imran, Purdue University. Paper in progress.</p>
+  <p>Some apps change their icon, name and behaviour after installation to pass as a different app. I decompile AndroZoo APKs to trace how, rank features that expose them by mutual information, and test whether those features still work on apps collected later.</p>
+</div>
+
+<div class="item">
+  <div class="head"><b>Blockchain payments for the State Bank of Pakistan</b><span class="when">2026</span></div>
+  <p class="meta">Research project at LUMS.</p>
+  <p>A proof of concept for central bank payments. I compared public and permissioned networks on cost, privacy and regulatory fit for remittances and donation records.</p>
+</div>
+
+<div class="item">
+  <div class="head"><b>Few-shot prompting or fine-tuning for Urdu?</b><span class="when">2026</span></div>
+  <p class="meta">Course project, CS 5316 NLP, with Akbar Munj, Alishba Javed Khan and Minaa Azmat.</p>
+  <p>How far can multilingual models get on Urdu sentiment and emotion with few labelled examples, and does LoRA fine-tuning do better on the same budget? We also found that a widely used Urdu emotion dataset can be solved from text length alone, and removed that shortcut.</p>
+</div>
+
+<h2>Writing</h2>
+<ul class="plain">
+  <li>Android app impersonation through activity aliases (working title). With Abdullah Imran, Purdue University. <span class="meta">Manuscript in preparation.</span></li>
+  <li>Digital assets in Pakistani banking. Research paper, Standard Chartered, 2026. <span class="meta">Published internally on the bank's Pulse network.</span></li>
+  <li>Few-shot prompting and fine-tuning for Urdu sentiment and emotion classification. With Akbar Munj, Alishba Javed Khan and Minaa Azmat. Course research report, LUMS, 2026. <span class="meta">In progress.</span></li>
+  <li><a href="https://medium.com/@27100318/what-makes-a-song-go-viral-on-spotify-77f3c21cd66f">What makes a song go viral on Spotify?</a> Medium, 2026. <span class="meta">Group project write-up, not peer reviewed.</span></li>
+</ul>
+
+<h2>Experience</h2>
+
+<div class="item" id="pakwheels">
+  <div class="head"><b>PakWheels</b><span class="when">Aug to Oct 2026</span></div>
+  <p class="meta">Automotive policy and data science research intern</p>
+  <p>Compared model-year cohorts in the platform's listings to measure how the ban on importing cars over five years old had raised prices. The government used the analysis when it lifted the limit in October 2026.</p>
+</div>
+
+<div class="item" id="scb">
+  <div class="head"><b>Standard Chartered</b><span class="when">Jun to Aug 2026</span></div>
+  <p class="meta">Corporate and investment banking intern, Global Internship Program</p>
+  <p>Built a RAG pipeline that drafts credit analyses from financial statements, cutting a three-day task to minutes. Also simulated settlement on tokenised deposits against correspondent banking.</p>
+</div>
+
+<div class="item">
+  <div class="head"><b>PwC</b><span class="when">Jul to Aug 2025</span></div>
+  <p class="meta">Business and risk consulting intern</p>
+  <p>Stress-tested systemically important banks against Basel III capital rules and compiled an industry risk compendium for the State Bank.</p>
+</div>
+
+<div class="item" id="nayapay">
+  <div class="head"><b>NayaPay</b><span class="when">May to Jun 2025</span></div>
+  <p class="meta">Data science summer analyst</p>
+  <p>Built an offline tool that turns plain-English questions into SQL, reaching 87% execution accuracy on unseen questions with a 2.4 second average response.</p>
+</div>
+
+<h2>Projects</h2>
+<p>Code for all of these is on <a href="https://github.com/vaniaamad23">GitHub</a>.</p>
+
+<div class="item">
+  <div class="head"><b><a href="https://github.com/vaniaamad23/spotify-popularity">What makes a song popular on Spotify?</a></b><span class="when">Python, Stata</span></div>
+  <p>The same question answered with machine learning and with econometrics. Genre explains about a quarter of popularity, and hits are the hardest songs to predict.</p>
+</div>
+
+<div class="item">
+  <div class="head"><b><a href="https://github.com/vaniaamad23/bank-ir-assistant">Investor relations assistant</a></b><span class="when">Python, local LLM</span></div>
+  <p>Answers questions about a bank's results from its filings, citing the page for every claim, and says so when the documents cannot answer.</p>
+</div>
+
+<div class="item">
+  <div class="head"><b><a href="https://github.com/vaniaamad23/scratchml">scratchml</a></b><span class="when">Python, NumPy</span></div>
+  <p>Classic machine learning algorithms written from scratch in NumPy and tested against scikit-learn.</p>
+</div>
+
+<div class="item">
+  <div class="head"><b><a href="https://github.com/vaniaamad23/oracle-swap">oracle-swap</a></b><span class="when">Solidity</span></div>
+  <p>A stablecoin and an exchange priced by Chainlink oracles, with protection against stale prices and slippage.</p>
+</div>
+
+<div class="item">
+  <div class="head"><b><a href="https://github.com/vaniaamad23/voice-nl2sql">Voice to SQL</a></b><span class="when">Python, Docker</span></div>
+  <p>Ask a database a question out loud and get back the SQL, the results and a chart.</p>
+</div>
+
+<div class="item">
+  <div class="head"><b><a href="https://github.com/vaniaamad23/glide">Glide</a></b><span class="when">Java, Android</span></div>
+  <p>A campus events app, built with a team of five.</p>
+</div>
+
+<p class="meta">Also: <a href="https://github.com/vaniaamad23/autohub">a car marketplace on SQL Server</a> and <a href="https://github.com/vaniaamad23/cpp-terminal-games">Monopoly set in Lahore</a>.</p>
+
+<h2>Teaching and leadership</h2>
+<ul class="plain">
+  <li><b>Head Teaching Assistant</b>, Data Science, LUMS, 2026 to now. Lead 10 TAs for 189 students.</li>
+  <li><b>Teaching Assistant</b>, Calculus II, Discrete Mathematics and Computational Problem-Solving, LUMS, 2024 to 2025.</li>
+  <li><b>Coding camp for girls</b>, LUMS Women in Computing. A week-long web development camp for 30 girls from six Lahore schools.</li>
+  <li><b>Business Development Team Lead</b>, AIESEC in Pakistan, 2023 to 2025.</li>
+</ul>
+
+<h2>Education</h2>
+<div class="item">
+  <div class="head"><b>Lahore University of Management Sciences</b><span class="when">2023 to 2027</span></div>
+  <p>BSc Computer Science, minor in Economics and Mathematics. CGPA 3.99 out of 4.00, ranked third in a cohort of about 400. Dean's Honor List in all six semesters so far.</p>
+
+</div>
+<div class="item">
+  <div class="head"><b>Karachi Grammar School</b><span class="when">2019 to 2023</span></div>
+  <p>A Levels in Mathematics, Further Mathematics, Economics and Physics.</p>
+</div>
+
+<h2>Awards</h2>
+<ul class="plain">
+  <li>Dean's Honor List, LUMS, six times from 2023 to 2026</li>
+  <li>Silver Medal, International Academic Marathon for Accounting and Finance, highest rank from Team Pakistan</li>
+  <li>Distinction, Pascal Competition in mathematics and computing</li>
+</ul>
+
+<footer>Last updated November 2026.</footer>
+</main>
+</body>
+</html>
