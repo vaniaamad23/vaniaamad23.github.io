@@ -4,179 +4,214 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vania Amad</title>
-<meta name="description" content="Vania Amad, computer science student at LUMS working on applied machine learning, Android security and data for economic policy.">
+<meta name="description" content="Vania Amad, computer science at LUMS. Data science for finance, Android security research, and language technology for Urdu.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#141414);--ink:light-dark(#1a1a1a,#e6e6e6);--mute:light-dark(#666,#9a9a9a);--rule:light-dark(#e5e5e5,#2c2c2c);--link:light-dark(#1f4e8c,#8db4e8)}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
+/* VOICE personal site for a CS and finance student applying to grad school: confident, editorial, still easy to read
+   IDEA a printed exhibition catalogue: one large title page, coloured plates for the main bodies of work, then an index
+   PICTURE dark title band with the name set very large and the portrait; four colour plates for research areas
+   COLOUR ink #121417, paper #f6f5f2, plates in teal, deep blue, sand and slate; one teal accent
+   TYPE Inter Tight light for display, Inter for text
+   LAYOUT name across the top with portrait right; plates in a 2x2 grid; lists below; phone stacks everything */
+:root{color-scheme:light;--ink:#121417;--paper:#f6f5f2;--mute:#5d6166;--rule:#d9d6cf;--teal:#2f7f7a;--blue:#1e3553;--sand:#d8c3a3;--slate:#5f7f9e;--cream:#ece6da}
 *{box-sizing:border-box;min-width:0}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,"Times New Roman",serif;overflow-x:clip}
-main{max-width:700px;margin:0 auto;padding:64px 20px 80px}
-a{color:var(--link);text-decoration:none}
-a:hover{text-decoration:underline}
-a:focus-visible{outline:2px solid var(--link);outline-offset:2px}
-header{display:flex;gap:28px;align-items:center}
-header .text{flex:1}
-header img{width:132px;height:152px;object-fit:cover;border-radius:4px;flex:none}
-h1{font-size:34px;font-weight:600;line-height:1.15;margin:0 0 6px;letter-spacing:-.01em}
-.sub{color:var(--mute);margin:0 0 4px}
-.links{margin:10px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:4px 20px}
-h2{font-size:20px;font-weight:600;margin:48px 0 14px}
-p{margin:0 0 14px}
-.item{margin:0 0 20px}
-.item p{margin:2px 0 0}
-.head{display:flex;justify-content:space-between;gap:16px;align-items:baseline}
-.head b{font-weight:600}
-.when{color:var(--mute);white-space:nowrap;font-size:16px}
-.meta{color:var(--mute);font-style:italic}
-ul.plain{margin:0;padding:0;list-style:none}
-ul.plain li{margin:0 0 8px}
-footer{margin-top:56px;color:var(--mute);font-size:15px}
-@media(max-width:560px){header{flex-direction:column-reverse;align-items:flex-start;gap:18px}header img{width:110px;height:127px}main{padding-top:40px}h1{font-size:30px}.head{flex-direction:column;gap:0}body{font-size:16.5px}}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(5vw,20px)}
+nav{position:sticky;top:0;z-index:5;background:var(--ink);color:var(--cream)}
+nav .wrap{display:flex;align-items:center;gap:8px 28px;flex-wrap:wrap;padding-top:16px;padding-bottom:16px}
+nav .me{font:500 17px/1 "Inter Tight",sans-serif;text-decoration:none;margin-right:auto}
+nav a.l{text-decoration:none;font-size:15px;opacity:.8}
+nav a.l:hover,nav a:focus-visible{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.hero{background:var(--ink);color:var(--cream);padding:clamp(40px,7vw,96px) 0 clamp(48px,7vw,88px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px 56px;align-items:end}
+.hero h1{font:300 clamp(64px,12.5vw,176px)/.92 "Inter Tight",sans-serif;letter-spacing:-.045em;margin:0}
+.hero img{width:clamp(150px,18vw,230px);aspect-ratio:3/3.5;object-fit:cover;border-radius:6px;filter:grayscale(.15)}
+.intro{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 56px;margin-top:20px;align-items:start}
+.intro p{font:400 clamp(20px,2.2vw,26px)/1.35 "Inter Tight",sans-serif;margin:0;letter-spacing:-.01em}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0;padding:0;list-style:none}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid var(--cream);border-radius:22px;text-decoration:none;font-size:15px}
+.links a:hover,.links a:focus-visible{background:var(--cream);color:var(--ink)}
+.facts{list-style:none;margin:0;padding:0;font-size:15px}
+.facts li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-top:1px solid #2c3035}
+.facts li span:first-child{opacity:.65}
+.facts a{text-underline-offset:3px}
+.band{background:var(--teal);color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0;font:400 clamp(20px,2.4vw,30px)/1 "Inter Tight",sans-serif;letter-spacing:-.01em}
+.track{display:inline-block;animation:slide 40s linear infinite}
+.track span{padding:0 28px}
+@keyframes slide{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.track{animation:none}html{scroll-behavior:auto}}
+section{padding:clamp(56px,8vw,104px) 0 0}
+.lab{display:grid;grid-template-columns:220px minmax(0,1fr);gap:16px 48px}
+h2{font:400 clamp(30px,3.6vw,46px)/1.05 "Inter Tight",sans-serif;letter-spacing:-.03em;margin:0}
+.about p{margin:0 0 16px;max-width:62ch}
+.fun{color:var(--mute)}
+.plates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:clamp(56px,8vw,104px)}
+.plate{padding:clamp(28px,4vw,56px);min-height:300px;display:flex;flex-direction:column;justify-content:flex-end;text-decoration:none;position:relative}
+.plate:nth-child(1){background:var(--teal);color:#fff}
+.plate:nth-child(2){background:var(--blue);color:#fff}
+.plate:nth-child(3){background:var(--sand);color:var(--ink)}
+.plate:nth-child(4){background:var(--slate);color:#fff}
+.plate small{font-size:14px;opacity:.85;margin-bottom:auto}
+.plate h3{font:400 clamp(28px,3.2vw,42px)/1.08 "Inter Tight",sans-serif;letter-spacing:-.025em;margin:0 0 14px;padding-bottom:14px;border-bottom:1.5px solid currentColor;max-width:18ch}
+.plate p{margin:0;font-size:15.5px;max-width:46ch;opacity:.92}
+.plate:hover h3,.plate:focus-visible h3{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1.5px}
+.plate:focus-visible{outline:3px solid var(--ink);outline-offset:-3px}
+.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.list li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr) auto;gap:6px 32px;padding:22px 0;border-bottom:1px solid var(--rule)}
+.list h3{font:500 20px/1.25 "Inter Tight",sans-serif;margin:0;letter-spacing:-.01em}
+.list h3 a{text-decoration:none}
+.list h3 a:hover{text-decoration:underline;text-underline-offset:4px}
+.list .who{color:var(--mute);font-size:15px;margin:4px 0 0}
+.list p{margin:0;font-size:16px}
+.list .when{color:var(--mute);font-size:15px;white-space:nowrap;text-align:right}
+.writing li{grid-template-columns:minmax(0,1fr) auto}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;border-top:1px solid var(--ink);padding-top:24px}
+.cols h3{font:500 15px/1.3 Inter,sans-serif;color:var(--mute);margin:0 0 12px}
+.cols ul{list-style:none;margin:0;padding:0}
+.cols li{margin:0 0 14px;font-size:16px}
+.cols b{font-weight:500}
+footer{background:var(--ink);color:var(--cream);margin-top:clamp(72px,10vw,128px);padding:clamp(56px,8vw,104px) 0 36px}
+footer .say{font:300 clamp(44px,8vw,112px)/.95 "Inter Tight",sans-serif;letter-spacing:-.04em;margin:0 0 28px}
+footer .mail{font:400 clamp(24px,4vw,52px)/1.1 "Inter Tight",sans-serif;letter-spacing:-.02em;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:8px;overflow-wrap:anywhere}
+footer .row{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:56px;padding-top:20px;border-top:1px solid #2c3035;font-size:15px}
+footer .row a{text-underline-offset:3px}
+footer .row span{margin-left:auto;opacity:.6}
+@media(max-width:820px){.lab{grid-template-columns:minmax(0,1fr)}.list li{grid-template-columns:minmax(0,1fr)}.list .when{text-align:left}.cols{grid-template-columns:minmax(0,1fr)}.intro{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero img{order:-1;width:130px}.plates{grid-template-columns:minmax(0,1fr)}.plate{min-height:240px}nav a.l{font-size:14px}footer .row span{margin-left:0;width:100%}}
 </style>
 </head>
 <body>
-<main>
 
-<header>
-  <div class="text">
-    <h1>Vania Amad</h1>
-    <p class="sub">Computer science, Lahore University of Management Sciences (LUMS)</p>
-    <ul class="links">
-      <li><a href="mailto:vaniammad@gmail.com">Email</a></li>
-      <li><a href="cv.pdf">CV</a></li>
-      <li><a href="https://www.linkedin.com/in/vania-amad-b52914346/">LinkedIn</a></li>
-      <li><a href="https://github.com/vaniaamad23">GitHub</a></li>
+<nav><div class="wrap">
+  <a class="me" href="#top">Vania Amad</a>
+  <a class="l" href="#about">About</a>
+  <a class="l" href="#research">Research</a>
+  <a class="l" href="#work">Projects</a>
+  <a class="l" href="#writing">Writing</a>
+  <a class="l" href="cv.pdf">CV</a>
+  <a class="l" href="https://www.linkedin.com/in/vania-amad-b52914346/">LinkedIn</a>
+  <a class="l" href="https://github.com/vaniaamad23">GitHub</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <h1>Vania<br>Amad</h1>
+  <img src="photo.jpg" alt="Portrait of Vania Amad" width="230" height="268">
+  <div class="intro">
+    <div>
+      <p>Computer science at LUMS. I work on data science for finance, study how fake apps fool people, and build tools that hold up for users systems tend to overlook.</p>
+      <ul class="links">
+        <li><a href="cv.pdf">CV</a></li>
+        <li><a href="https://www.linkedin.com/in/vania-amad-b52914346/">LinkedIn</a></li>
+        <li><a href="https://github.com/vaniaamad23">GitHub</a></li>
+      </ul>
+    </div>
+    <ul class="facts">
+      <li><span>Degree</span><span>BSc CS, minor in Econ and Maths</span></li>
+      <li><span>CGPA</span><span>3.99 / 4.00, 3rd of about 400</span></li>
+      <li><span>Graduating</span><span>May 2027</span></li>
+      <li><span>Contact</span><a href="mailto:vaniammad@gmail.com">vaniammad@gmail.com</a></li>
     </ul>
   </div>
-  <img src="photo.jpg" alt="Vania Amad" width="132" height="152">
-</header>
+</div></header>
 
-<h2>About</h2>
-<p>I'm a final-year computer science student at LUMS, with a minor in economics and mathematics, graduating in May 2027. I have a 3.99 GPA, rank third in my cohort of about 400, and am Head Teaching Assistant for Data Science.</p>
-<p>I'm most interested in data science for finance. At <a href="#scb">Standard Chartered</a> I built a pipeline that drafts credit analyses from financial statements and simulated how tokenised deposits could speed up cross-border settlement. At <a href="#nayapay">NayaPay</a> I built a tool that lets staff query payment data in plain English, and at PwC I stress-tested banks against Basel III capital rules. My research with Professor Abdullah Imran at Purdue looks at how malicious Android apps pass themselves off as trusted ones. Alongside machine learning, natural language processing and algorithms, I've taken econometrics, probability and statistics, which taught me to ask what a model's results actually show before trusting them.</p>
-<p>Also, I have an ~800 day Wordle streak and a high score of 625 in <a href="https://krillion.io/">Krillion</a>.</p>
+<div class="band" aria-hidden="true"><div class="track">
+  <span>Credit analysis</span><span>Android security</span><span>Urdu NLP</span><span>Payments and remittances</span><span>Econometrics</span><span>Import policy</span>
+  <span>Credit analysis</span><span>Android security</span><span>Urdu NLP</span><span>Payments and remittances</span><span>Econometrics</span><span>Import policy</span>
+</div></div>
 
-<h2>Research</h2>
-
-<div class="item">
-  <div class="head"><b>How Android apps impersonate other apps</b><span class="when">2026 to now</span></div>
-  <p class="meta">With Professor Abdullah Imran, Purdue University. Paper in progress.</p>
-  <p>Some apps change their icon, name and behaviour after installation to pass as a different app. I decompile AndroZoo APKs to trace how, rank features that expose them by mutual information, and test whether those features still work on apps collected later.</p>
+<section id="about"><div class="wrap lab about">
+  <h2>About</h2>
+  <div>
+    <p>I'm a final-year computer science student at LUMS, with a minor in economics and mathematics, and Head Teaching Assistant for Data Science.</p>
+    <p>I'm most interested in data science for finance. At Standard Chartered I built a pipeline that drafts credit analyses from financial statements and simulated how tokenised deposits could speed up cross-border settlement. At NayaPay I built a tool that lets staff query payment data in plain English, and at PwC I stress-tested banks against Basel III capital rules. With Professor Abdullah Imran at Purdue, I study how malicious Android apps pass themselves off as trusted ones. Alongside machine learning and NLP, I've taken econometrics, probability and statistics, which taught me to ask what a model's results actually show before trusting them.</p>
+    <p class="fun">Also, I have an ~800 day Wordle streak and a high score of 625 in <a href="https://krillion.io/">Krillion</a>.</p>
+  </div>
 </div>
 
-<div class="item">
-  <div class="head"><b>Blockchain payments for the State Bank of Pakistan</b><span class="when">2026</span></div>
-  <p class="meta">Research project at LUMS.</p>
-  <p>A proof of concept for central bank payments. I compared public and permissioned networks on cost, privacy and regulatory fit for remittances and donation records.</p>
+<div class="plates" id="research">
+  <a class="plate" href="#r-android"><small>Research, Purdue University</small><h3>How fake apps pass as real ones</h3><p>Tracing how Android apps change their icon, name and behaviour after installation, and which features still catch them months later.</p></a>
+  <a class="plate" href="#e-scb"><small>Standard Chartered</small><h3>Credit analysis from financial statements</h3><p>A retrieval-augmented pipeline that turns a three-day analyst task into minutes, and where it struggles.</p></a>
+  <a class="plate" href="#e-pakwheels"><small>PakWheels</small><h3>Data behind an import policy</h3><p>Model-year cohorts that showed how the five-year import limit raised car prices, used when the limit was lifted.</p></a>
+  <a class="plate" href="#r-urdu"><small>LUMS, CS 5316</small><h3>Language models for Urdu</h3><p>How far few labelled examples go, whether LoRA helps, and a dataset shortcut we found and removed.</p></a>
 </div>
+</section>
 
-<div class="item">
-  <div class="head"><b>Few-shot prompting or fine-tuning for Urdu?</b><span class="when">2026</span></div>
-  <p class="meta">Course project, CS 5316 NLP, with Akbar Munj, Alishba Javed Khan and Minaa Azmat.</p>
-  <p>How far can multilingual models get on Urdu sentiment and emotion with few labelled examples, and does LoRA fine-tuning do better on the same budget? We also found that a widely used Urdu emotion dataset can be solved from text length alone, and removed that shortcut.</p>
-</div>
+<section><div class="wrap lab">
+  <h2>Research</h2>
+  <ul class="list">
+    <li id="r-android"><div><h3>Android app impersonation</h3><p class="who">With Prof. Abdullah Imran, Purdue. Manuscript in preparation.</p></div><p>I decompile AndroZoo APKs to trace activity aliases and runtime switching, rank features by mutual information, and test whether they still work on apps collected later.</p><span class="when">2026 to now</span></li>
+    <li><div><h3>Blockchain payments for the State Bank of Pakistan</h3><p class="who">Research project, LUMS</p></div><p>A proof of concept comparing public and permissioned networks on cost, privacy and regulatory fit for remittances and donation records.</p><span class="when">2026</span></li>
+    <li id="r-urdu"><div><h3>Few-shot prompting or fine-tuning for Urdu?</h3><p class="who">With A. Munj, A. J. Khan and M. Azmat</p></div><p>Multilingual models on Urdu sentiment and emotion as labelled data grows, against LoRA on the same budget.</p><span class="when">2026</span></li>
+  </ul>
+</div></section>
 
-<h2>Writing</h2>
-<ul class="plain">
-  <li>Android app impersonation through activity aliases (working title). With Abdullah Imran, Purdue University. <span class="meta">Manuscript in preparation.</span></li>
-  <li>Digital assets in Pakistani banking. Research paper, Standard Chartered, 2026. <span class="meta">Published internally on the bank's Pulse network.</span></li>
-  <li>Few-shot prompting and fine-tuning for Urdu sentiment and emotion classification. With Akbar Munj, Alishba Javed Khan and Minaa Azmat. Course research report, LUMS, 2026. <span class="meta">In progress.</span></li>
-  <li><a href="https://medium.com/@27100318/what-makes-a-song-go-viral-on-spotify-77f3c21cd66f">What makes a song go viral on Spotify?</a> Medium, 2026. <span class="meta">Group project write-up, not peer reviewed.</span></li>
-</ul>
+<section><div class="wrap lab">
+  <h2>Experience</h2>
+  <ul class="list">
+    <li id="e-pakwheels"><div><h3>PakWheels</h3><p class="who">Policy and data science research intern</p></div><p>Measured how the ban on importing cars over five years old raised prices. The government used the analysis when it lifted the limit in October 2026.</p><span class="when">Aug to Oct 2026</span></li>
+    <li id="e-scb"><div><h3>Standard Chartered</h3><p class="who">Corporate and investment banking intern</p></div><p>Built a RAG pipeline that drafts credit analyses from financial statements, and simulated settlement on tokenised deposits.</p><span class="when">Jun to Aug 2026</span></li>
+    <li><div><h3>PwC</h3><p class="who">Business and risk consulting intern</p></div><p>Stress-tested systemically important banks against Basel III and compiled an industry risk compendium for the State Bank.</p><span class="when">Jul to Aug 2025</span></li>
+    <li><div><h3>NayaPay</h3><p class="who">Data science summer analyst</p></div><p>Built an offline plain-English-to-SQL tool: 87% execution accuracy on unseen questions, 2.4 second average response.</p><span class="when">May to Jun 2025</span></li>
+  </ul>
+</div></section>
 
-<h2>Experience</h2>
+<section id="work"><div class="wrap lab">
+  <h2>Projects</h2>
+  <ul class="list">
+    <li><div><h3><a href="https://github.com/vaniaamad23/spotify-popularity">What makes a song popular on Spotify?</a></h3></div><p>Machine learning and econometrics on the same question. Genre explains about a quarter of popularity; hits are hardest to predict.</p><span class="when">Python, Stata</span></li>
+    <li><div><h3><a href="https://github.com/vaniaamad23/bank-ir-assistant">Investor relations assistant</a></h3></div><p>Answers questions from a bank's filings, cites the page for every claim, and says so when it can't answer.</p><span class="when">Python, local LLM</span></li>
+    <li><div><h3><a href="https://github.com/vaniaamad23/scratchml">scratchml</a></h3></div><p>Classic machine learning algorithms written from scratch and tested against scikit-learn.</p><span class="when">Python, NumPy</span></li>
+    <li><div><h3><a href="https://github.com/vaniaamad23/oracle-swap">oracle-swap</a></h3></div><p>A stablecoin and an oracle-priced exchange with stale-price and slippage protection.</p><span class="when">Solidity</span></li>
+    <li><div><h3><a href="https://github.com/vaniaamad23/voice-nl2sql">Voice to SQL</a></h3></div><p>Ask a database a question out loud and get the SQL, the results and a chart.</p><span class="when">Python, Docker</span></li>
+    <li><div><h3><a href="https://github.com/vaniaamad23/glide">Glide</a></h3></div><p>A campus events app, built with a team of five.</p><span class="when">Java, Android</span></li>
+  </ul>
+</div></section>
 
-<div class="item" id="pakwheels">
-  <div class="head"><b>PakWheels</b><span class="when">Aug to Oct 2026</span></div>
-  <p class="meta">Automotive policy and data science research intern</p>
-  <p>Compared model-year cohorts in the platform's listings to measure how the ban on importing cars over five years old had raised prices. The government used the analysis when it lifted the limit in October 2026.</p>
-</div>
+<section id="writing"><div class="wrap lab">
+  <h2>Writing</h2>
+  <ul class="list writing">
+    <li><div><h3>Android app impersonation through activity aliases</h3><p class="who">With A. Imran. Manuscript in preparation.</p></div><span class="when">Working title</span></li>
+    <li><div><h3>Digital assets in Pakistani banking</h3><p class="who">Standard Chartered. Published internally on the bank's Pulse network.</p></div><span class="when">2026</span></li>
+    <li><div><h3>Few-shot prompting and fine-tuning for Urdu sentiment and emotion</h3><p class="who">With A. Munj, A. J. Khan and M. Azmat. Course research report, in progress.</p></div><span class="when">2026</span></li>
+    <li><div><h3><a href="https://medium.com/@27100318/what-makes-a-song-go-viral-on-spotify-77f3c21cd66f">What makes a song go viral on Spotify?</a></h3><p class="who">Medium. Group project write-up, not peer reviewed.</p></div><span class="when">2026</span></li>
+  </ul>
+</div></section>
 
-<div class="item" id="scb">
-  <div class="head"><b>Standard Chartered</b><span class="when">Jun to Aug 2026</span></div>
-  <p class="meta">Corporate and investment banking intern, Global Internship Program</p>
-  <p>Built a RAG pipeline that drafts credit analyses from financial statements, cutting a three-day task to minutes. Also simulated settlement on tokenised deposits against correspondent banking.</p>
-</div>
+<section><div class="wrap">
+  <div class="cols">
+    <div><h3>Teaching and leadership</h3><ul>
+      <li><b>Head Teaching Assistant</b>, Data Science, LUMS. 10 TAs, 189 students.</li>
+      <li><b>Teaching Assistant</b>, Calculus II, Discrete Maths, Computational Problem-Solving.</li>
+      <li><b>Coding camp</b> for 30 schoolgirls, LUMS Women in Computing.</li>
+      <li><b>Business Development Team Lead</b>, AIESEC in Pakistan.</li>
+    </ul></div>
+    <div><h3>Education</h3><ul>
+      <li><b>Lahore University of Management Sciences</b><br>BSc Computer Science, minor in Economics and Mathematics, 2023 to 2027. CGPA 3.99.</li>
+      <li><b>Karachi Grammar School</b><br>A Levels in Mathematics, Further Mathematics, Economics and Physics.</li>
+    </ul></div>
+    <div><h3>Awards</h3><ul>
+      <li>Dean's Honor List, every semester from 2023 to 2026</li>
+      <li>Silver Medal, International Academic Marathon for Accounting and Finance, top from Pakistan</li>
+      <li>Distinction, Pascal Competition</li>
+    </ul></div>
+  </div>
+</div></section>
 
-<div class="item">
-  <div class="head"><b>PwC</b><span class="when">Jul to Aug 2025</span></div>
-  <p class="meta">Business and risk consulting intern</p>
-  <p>Stress-tested systemically important banks against Basel III capital rules and compiled an industry risk compendium for the State Bank.</p>
-</div>
+<footer><div class="wrap">
+  <p class="say">Let's talk.</p>
+  <a class="mail" href="mailto:vaniammad@gmail.com">vaniammad@gmail.com</a>
+  <div class="row">
+    <a href="cv.pdf">CV</a>
+    <a href="https://www.linkedin.com/in/vania-amad-b52914346/">LinkedIn</a>
+    <a href="https://github.com/vaniaamad23">GitHub</a>
+    <a href="simple.html">Plain version</a>
+    <span>Last updated November 2026</span>
+  </div>
+</div></footer>
 
-<div class="item" id="nayapay">
-  <div class="head"><b>NayaPay</b><span class="when">May to Jun 2025</span></div>
-  <p class="meta">Data science summer analyst</p>
-  <p>Built an offline tool that turns plain-English questions into SQL, reaching 87% execution accuracy on unseen questions with a 2.4 second average response.</p>
-</div>
-
-<h2>Projects</h2>
-<p>Code for all of these is on <a href="https://github.com/vaniaamad23">GitHub</a>.</p>
-
-<div class="item">
-  <div class="head"><b><a href="https://github.com/vaniaamad23/spotify-popularity">What makes a song popular on Spotify?</a></b><span class="when">Python, Stata</span></div>
-  <p>The same question answered with machine learning and with econometrics. Genre explains about a quarter of popularity, and hits are the hardest songs to predict.</p>
-</div>
-
-<div class="item">
-  <div class="head"><b><a href="https://github.com/vaniaamad23/bank-ir-assistant">Investor relations assistant</a></b><span class="when">Python, local LLM</span></div>
-  <p>Answers questions about a bank's results from its filings, citing the page for every claim, and says so when the documents cannot answer.</p>
-</div>
-
-<div class="item">
-  <div class="head"><b><a href="https://github.com/vaniaamad23/scratchml">scratchml</a></b><span class="when">Python, NumPy</span></div>
-  <p>Classic machine learning algorithms written from scratch in NumPy and tested against scikit-learn.</p>
-</div>
-
-<div class="item">
-  <div class="head"><b><a href="https://github.com/vaniaamad23/oracle-swap">oracle-swap</a></b><span class="when">Solidity</span></div>
-  <p>A stablecoin and an exchange priced by Chainlink oracles, with protection against stale prices and slippage.</p>
-</div>
-
-<div class="item">
-  <div class="head"><b><a href="https://github.com/vaniaamad23/voice-nl2sql">Voice to SQL</a></b><span class="when">Python, Docker</span></div>
-  <p>Ask a database a question out loud and get back the SQL, the results and a chart.</p>
-</div>
-
-<div class="item">
-  <div class="head"><b><a href="https://github.com/vaniaamad23/glide">Glide</a></b><span class="when">Java, Android</span></div>
-  <p>A campus events app, built with a team of five.</p>
-</div>
-
-<p class="meta">Also: <a href="https://github.com/vaniaamad23/autohub">a car marketplace on SQL Server</a> and <a href="https://github.com/vaniaamad23/cpp-terminal-games">Monopoly set in Lahore</a>.</p>
-
-<h2>Teaching and leadership</h2>
-<ul class="plain">
-  <li><b>Head Teaching Assistant</b>, Data Science, LUMS, 2026 to now. Lead 10 TAs for 189 students.</li>
-  <li><b>Teaching Assistant</b>, Calculus II, Discrete Mathematics and Computational Problem-Solving, LUMS, 2024 to 2025.</li>
-  <li><b>Coding camp for girls</b>, LUMS Women in Computing. A week-long web development camp for 30 girls from six Lahore schools.</li>
-  <li><b>Business Development Team Lead</b>, AIESEC in Pakistan, 2023 to 2025.</li>
-</ul>
-
-<h2>Education</h2>
-<div class="item">
-  <div class="head"><b>Lahore University of Management Sciences</b><span class="when">2023 to 2027</span></div>
-  <p>BSc Computer Science, minor in Economics and Mathematics. CGPA 3.99 out of 4.00, ranked third in a cohort of about 400. Dean's Honor List in all six semesters so far.</p>
-
-</div>
-<div class="item">
-  <div class="head"><b>Karachi Grammar School</b><span class="when">2019 to 2023</span></div>
-  <p>A Levels in Mathematics, Further Mathematics, Economics and Physics.</p>
-</div>
-
-<h2>Awards</h2>
-<ul class="plain">
-  <li>Dean's Honor List, LUMS, six times from 2023 to 2026</li>
-  <li>Silver Medal, International Academic Marathon for Accounting and Finance, highest rank from Team Pakistan</li>
-  <li>Distinction, Pascal Competition in mathematics and computing</li>
-</ul>
-
-<footer>Last updated November 2026.</footer>
-</main>
 </body>
 </html>
