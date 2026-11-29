@@ -39,27 +39,19 @@ nav a.l:hover,nav a:focus-visible{opacity:1;text-decoration:underline;text-under
 .facts li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-top:1px solid #2c3035}
 .facts li span:first-child{opacity:.65}
 .facts a{text-underline-offset:3px}
-.band{background:var(--teal);color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0;font:400 clamp(20px,2.4vw,30px)/1 "Inter Tight",sans-serif;letter-spacing:-.01em}
-.track{display:inline-block;animation:slide 40s linear infinite}
-.track span{padding:0 28px}
-@keyframes slide{to{transform:translateX(-50%)}}
-@media(prefers-reduced-motion:reduce){.track{animation:none}html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 section{padding:clamp(56px,8vw,104px) 0 0}
 .lab{display:grid;grid-template-columns:220px minmax(0,1fr);gap:16px 48px}
 h2{font:400 clamp(30px,3.6vw,46px)/1.05 "Inter Tight",sans-serif;letter-spacing:-.03em;margin:0}
 .about p{margin:0 0 16px;max-width:62ch}
-.fun{color:var(--mute)}
-.plates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:clamp(56px,8vw,104px)}
+.plates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:var(--paper);margin-top:clamp(56px,8vw,104px)}
 .plate{padding:clamp(28px,4vw,56px);min-height:300px;display:flex;flex-direction:column;justify-content:flex-end;text-decoration:none;position:relative}
-.plate:nth-child(1){background:var(--teal);color:#fff}
-.plate:nth-child(2){background:var(--blue);color:#fff}
-.plate:nth-child(3){background:var(--sand);color:var(--ink)}
-.plate:nth-child(4){background:var(--slate);color:#fff}
+.plate{background:var(--blue);color:#fff}
 .plate small{font-size:14px;opacity:.85;margin-bottom:auto}
 .plate h3{font:400 clamp(28px,3.2vw,42px)/1.08 "Inter Tight",sans-serif;letter-spacing:-.025em;margin:0 0 14px;padding-bottom:14px;border-bottom:1.5px solid currentColor;max-width:18ch}
 .plate p{margin:0;font-size:15.5px;max-width:46ch;opacity:.92}
 .plate:hover h3,.plate:focus-visible h3{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1.5px}
-.plate:focus-visible{outline:3px solid var(--ink);outline-offset:-3px}
+.plate:focus-visible{outline:3px solid var(--cream);outline-offset:-6px}
 .list{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
 .list li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr) auto;gap:6px 32px;padding:22px 0;border-bottom:1px solid var(--rule)}
 .list h3{font:500 20px/1.25 "Inter Tight",sans-serif;margin:0;letter-spacing:-.01em}
@@ -102,7 +94,6 @@ footer .row span{margin-left:auto;opacity:.6}
   <img src="photo.jpg" alt="Portrait of Vania Amad" width="230" height="268">
   <div class="intro">
     <div>
-      <p>Computer science at LUMS. I work on data science for finance, study how fake apps fool people, and build tools that hold up for users systems tend to overlook.</p>
       <ul class="links">
         <li><a href="cv.pdf">CV</a></li>
         <li><a href="https://www.linkedin.com/in/vania-amad-b52914346/">LinkedIn</a></li>
@@ -118,17 +109,12 @@ footer .row span{margin-left:auto;opacity:.6}
   </div>
 </div></header>
 
-<div class="band" aria-hidden="true"><div class="track">
-  <span>Credit analysis</span><span>Android security</span><span>Urdu NLP</span><span>Payments and remittances</span><span>Econometrics</span><span>Import policy</span>
-  <span>Credit analysis</span><span>Android security</span><span>Urdu NLP</span><span>Payments and remittances</span><span>Econometrics</span><span>Import policy</span>
-</div></div>
-
 <section id="about"><div class="wrap lab about">
   <h2>About</h2>
   <div>
     <p>I'm a final-year computer science student at LUMS, with a minor in economics and mathematics, and Head Teaching Assistant for Data Science.</p>
     <p>I'm most interested in data science for finance. At Standard Chartered I built a pipeline that drafts credit analyses from financial statements and simulated how tokenised deposits could speed up cross-border settlement. At NayaPay I built a tool that lets staff query payment data in plain English, and at PwC I stress-tested banks against Basel III capital rules. With Professor Abdullah Imran at Purdue, I study how malicious Android apps pass themselves off as trusted ones. Alongside machine learning and NLP, I've taken econometrics, probability and statistics, which taught me to ask what a model's results actually show before trusting them.</p>
-    <p class="fun">Also, I have an ~800 day Wordle streak and a high score of 625 in <a href="https://krillion.io/">Krillion</a>.</p>
+    <p>Also, I have an ~800 day Wordle streak and a high score of 625 in <a href="https://krillion.io/">Krillion</a>.</p>
   </div>
 </div>
 
@@ -202,7 +188,7 @@ footer .row span{margin-left:auto;opacity:.6}
 </div></section>
 
 <footer><div class="wrap">
-  <p class="say">Let's talk.</p>
+  <p class="say">Contact</p>
   <a class="mail" href="mailto:vaniammad@gmail.com">vaniammad@gmail.com</a>
   <div class="row">
     <a href="cv.pdf">CV</a>
